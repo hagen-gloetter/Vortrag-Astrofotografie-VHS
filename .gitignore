@@ -15,3 +15,15 @@ venv/
 *~
 Präsenation/~$Astro-fotografie.pptx
 Präsenation/~$Astro-fotografie-v3.pptx
+Präsenation/~$Astro-fotografie-v2.pptx
+/Demo/SeeStarS50pro/LIGHTS
+/Demo/SeeStarS50pro/LIGHTS_jpg
+/Demo/SeeStarS50pro/LIGHTS_FITS
+
+# Astronomische Rohdaten
+*.fit
+*.fits
+*.FIT
+*.FITS
+/Demo/SeeStarS50pro/LIGHTS_jpg
+/Demo/SeeStarS50pro/LIGHTS_jpg
