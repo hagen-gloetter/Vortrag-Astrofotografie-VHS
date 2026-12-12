@@ -10,13 +10,15 @@ Dieses Repository enthält das vollständige Vortragsskript, die Anleitung zum E
 
 > **Leitidee:** Es gibt nicht das beste Gerät. Es gibt nur ein geeignetes Werkzeug für ein bestimmtes Ziel. Die Physik des Lichts zeigt, welches.
 
----
+## Die gehaltene Präsentation
 
-## Worum geht es?
+- [Keynote-Fassung (gehalten)](Praesentation/Astro-fotografie-v8_gehalten.key)
+- [Keynote-Fassung, komprimiert](Praesentation/Astro-fotografie-v8_gehalten_min.key)
+- [PowerPoint-Fassung, komprimiert](Praesentation/Astro-fotografie-v8_gehalten_min.pptx)
 
-Der Vortrag folgt dem **Weg des Lichts** und stellt erst am Ende die Geräte vor:
+## Skripte und Entwürfe
 
-**Objekt → Atmosphäre → Optik → Sensor → Himmelsbewegung → Rauschen und Stacking → Filter → Werkzeuge → Aufnahme → Bearbeitung**
+Es gibt mehrere Fassungen. Die folgenden Dateien sind Manuskripte und Arbeitsmaterialien, nicht alle beschreiben dieselbe Präsentation:
 
 Jedes Gerät, vom Smartphone über die DSLR und das Smart-Teleskop bis zum klassischen Teleskop, ist eine bestimmte Kombination derselben physikalischen Bausteine. Wer diese Bausteine versteht, kann jedes System selbst einordnen.
 
@@ -57,66 +59,27 @@ Jedes Gerät, vom Smartphone über die DSLR und das Smart-Teleskop bis zum klass
 
 | Datei | Zweck |
 |---|---|
-| [`02-astrofotografie-vortrag.md`](02-astrofotografie-vortrag.md) | **Das Vortragsskript.** Pro Folie: Folieninhalt, Visualisierung, Kernaussage, Sprechtext, Übergang |
-| [`01_prompt.md`](01_prompt.md) | Prompt, mit dem ein KI-System aus dem Skript die PowerPoint-Datei erzeugt |
-| [`04_bildprompts.md`](04_bildprompts.md) | Bildprompts und Stilvorgaben für 28 erklärende Schaubilder und Alltagsbilder |
-| [`THIRD_PARTY_NOTICES.md`](THIRD_PARTY_NOTICES.md) | Hinweise zu Fremdinhalten und Marken |
-| [`CONTRIBUTING.md`](CONTRIBUTING.md) | So kann man Korrekturen und Verbesserungen beitragen |
-| [`CHANGELOG.md`](CHANGELOG.md) | Änderungsverlauf |
-| [`CITATION.cff`](CITATION.cff) | Zitierhinweis |
-| [`LICENSE`](LICENSE) | MIT-Lizenz für Skripte und Quellcode |
-| [`LICENSE-CONTENT.md`](LICENSE-CONTENT.md) | CC BY 4.0 für Texte, Folien und Prompts |
+| [Bilder-Astro/](Bilder-Astro/) | Eigene Astrofotografien |
+| [Bilder-KI/](Bilder-KI/) | KI-generierte Illustrationen |
+| [Bilder-Sonstige/](Bilder-Sonstige/) | Weitere Fotos und Bildmaterial |
+| [Live-Demonstration/](Live-Demonstration/) | Screenshots, Beispieldaten und Ergebnisse der Live-Demo |
+| [Praesentation/](Praesentation/) | Präsentationsdateien |
+| [Vorbereitung-und-Skripte/](Vorbereitung-und-Skripte/) | Vortragsskripte, Prompts und Entwürfe |
+| [Codes/](Codes/) | Hilfsskripte |
 
-### Aufbau einer Folie im Skript
+Der Bildverkleinerer benötigt `ffmpeg` und `ffprobe`. Ohne Argumente verarbeitet [`reduce_size.sh`](Codes/reduce_size.sh) JPG-, JPEG- und PNG-Dateien direkt in `Bilder-Astro/` und legt verkleinerte Kopien unter `Bilder-Astro/Optimiert/` ab. Quelle und Ziel lassen sich als erste und zweite Argumente angeben.
 
-```text
-## Folie N – Titel
-### Folieninhalt      sichtbarer Text auf der Folie (inkl. Merkzeilen)
-### Visualisierung    gewünschtes Bild oder Schaubild
-### Kernaussage       zentrale Botschaft
-### Sprechtext        ausformulierter Vortragstext
-### Interaktion       Frage ans Publikum (nur an einzelnen Folien)
-### Übergang          Verbindung zur nächsten Folie
-```
+## Lizenzen und Bildrechte
 
-Am Ende vieler Folien stehen zwei Merkzeilen:
+- Vortragstexte und Prompts: [CC BY 4.0](LICENSE-CONTENT.md).
+- Hilfsskripte und Quellcode: [MIT](LICENSE).
+- Eigene Fotos: nicht automatisch freigegeben; siehe [LICENSE-CONTENT.md](LICENSE-CONTENT.md).
+- Fremdinhalte und Bildnachweise: [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).
 
-- **Physik dahinter:** der physikalische Grund in einem Satz
-- **Für Ihr Foto:** die praktische Konsequenz in einem Satz
+Das Seestar-Benutzerhandbuch ist nicht Teil des aktuellen Repository-Inhalts. Bitte laden Sie es bei Bedarf direkt beim Hersteller herunter. Die Lizenz- und Herkunftsangaben für einzelne Bilder sind nicht für alle Dateien vollständig dokumentiert; prüfen Sie die Hinweise, bevor Sie Material weiterverwenden.
 
----
+## Weitere Informationen
 
-## So wird aus dem Skript eine Präsentation
-
-1. **PowerPoint erzeugen:** Geben Sie [`01_prompt.md`](01_prompt.md) zusammen mit [`02-astrofotografie-vortrag.md`](02-astrofotografie-vortrag.md) an ein KI-System mit Dateierzeugung und Codeausführung (zum Beispiel ChatGPT mit Code Interpreter oder einen Coding-Agenten). Das System erzeugt `astrofotografie-vortrag.pptx` und ein wiederholbares Skript `build_pptx.py`. Das Ergebnis sind 88 Folien: 64 Hauptfolien, 11 Kapiteltrenner, 1 Anhangtrenner und 12 Reservefolien. Der Sprechtext landet in den Referentennotizen.
-2. **Eigene Bilder einsetzen:** Die meisten Visualisierungen sind **eigene Aufnahmen**. Die erzeugte Datei enthält dafür benannte Platzhalter (`BILD_FolieN_k`), die Sie in PowerPoint ersetzen.
-3. **Erklärende Schaubilder:** Mit den Prompts aus [`04_bildprompts.md`](04_bildprompts.md) lassen sich passende Illustrationen im einheitlichen Stil „Planetarium" erzeugen. Genaue Teile wie Spektrallinien oder das Bayer-Raster werden nativ in PowerPoint gebaut.
-
----
-
-## Quellen und Grundlagen
-
-- Angaben zum Smart-Teleskop (Öffnung, Brennweite, Gesichtsfeld, Filter, EQ-Modus) stammen aus der Herstellerangabe zum Seestar S50 Pro. Die Anleitung selbst ist urheberrechtlich geschützt und **nicht Teil dieses Repositories** (siehe [`THIRD_PARTY_NOTICES.md`](THIRD_PARTY_NOTICES.md)).
-- Die physikalischen Aussagen wurden sorgfältig geprüft, ersetzen aber keine Fachbegutachtung. Fehler melden Sie bitte als Issue (siehe [`CONTRIBUTING.md`](CONTRIBUTING.md)).
-
----
-
-## Lizenz
-
-Das Repository verwendet zwei Lizenzen:
-
-| Was | Lizenz |
-|---|---|
-| Texte, Vortragsskript, Folien und Prompts | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.de), siehe [`LICENSE-CONTENT.md`](LICENSE-CONTENT.md) |
-| Skripte und Quellcode (zum Beispiel `build_pptx.py`) | [MIT](LICENSE) |
-| Fremdbilder und Fremdinhalte | jeweilige Ursprungslizenz, dokumentiert in [`THIRD_PARTY_NOTICES.md`](THIRD_PARTY_NOTICES.md) |
-
-Sie dürfen den Vortrag halten, anpassen und weitergeben, auch in eigenen Kursen und gegen Honorar. Bitte nennen Sie die Quelle und weisen Sie auf Änderungen hin. Eigene Fotos des Autors sind **nicht** automatisch freigegeben (siehe [`LICENSE-CONTENT.md`](LICENSE-CONTENT.md)).
-
-## Autor
-
-Hagen Glötter, [GitHub](https://github.com/hagen-gloetter)
-
-## Mitmachen
-
-Fehler im Skript, unklare Erklärungen oder Verbesserungsvorschläge sind willkommen. Lesen Sie dazu [`CONTRIBUTING.md`](CONTRIBUTING.md).
+- [Mitwirken](CONTRIBUTING.md)
+- [Änderungsverlauf](CHANGELOG.md)
+- [Zitierhinweis](CITATION.cff)

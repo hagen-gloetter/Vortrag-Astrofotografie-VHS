@@ -1,7 +1,7 @@
 cff-version: 1.2.0
 message: "Wenn Sie dieses Material verwenden, zitieren Sie es bitte wie folgt."
 title: "Astrofotografie – Physik und Technik des Nachthimmels"
-type: dataset
+type: other
 authors:
   - family-names: "Glötter"
     given-names: "Hagen"

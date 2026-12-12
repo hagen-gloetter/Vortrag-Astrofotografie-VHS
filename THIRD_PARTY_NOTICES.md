@@ -1,6 +1,6 @@
 # Hinweise zu Fremdinhalten
 
-Dieses Dokument listet Inhalte Dritter, die im Vortrag erwähnt oder verwendet werden. Fremdbilder behalten ihre jeweilige Ursprungslizenz.
+Dieses Dokument listet bekannte Inhalte Dritter, die im Vortrag erwähnt oder verwendet werden. Fremdbilder behalten ihre jeweilige Ursprungslizenz. Nicht belegte Angaben sind ausdrücklich als ungeklärt markiert und keine Nutzungserlaubnis.
 
 ## Fremdbilder
 
@@ -8,7 +8,7 @@ Zurzeit enthält das Repository **keine** Fremdbilder. Wenn Sie Fremdbilder in d
 
 | Folie | Datei | Urheber | Quelle (URL) | Lizenz | Änderungen |
 |---|---|---|---|---|---|
-| | | | | | |
+| – | [`Werbung in der Zeitung.jpg`](Werbung%20in%20der%20Zeitung.jpg) | Nicht dokumentiert | Nicht dokumentiert | Ungeklärt | Zeitungsabbildung; vor Weitergabe Rechte klären |
 
 ## Quellen für Produktangaben
 
@@ -16,7 +16,7 @@ Zurzeit enthält das Repository **keine** Fremdbilder. Wenn Sie Fremdbilder in d
 |---|---|
 | Technische Daten und Betriebsarten des Smart-Teleskops (Öffnung, Brennweite, Gesichtsfeld, Filter, EQ-Modus, Standardbelichtung) | Herstellerangaben, Benutzerhandbuch „Seestar S50 Pro User Manual V1" der Firma ZWO |
 
-Das Benutzerhandbuch ist urheberrechtlich geschützt. Es wird in diesem Repository **nicht** verbreitet und ist deshalb in `.gitignore` ausgeschlossen. Bitte laden Sie es bei Bedarf direkt beim Hersteller herunter.
+Das Benutzerhandbuch ist urheberrechtlich geschützt und nicht Teil des aktuellen Repository-Inhalts. Ein versehentlich zuvor mitgetracktes Exemplar wurde entfernt; passende lokale Handbuchdateien werden durch `.gitignore` ausgeschlossen. Bitte laden Sie das Handbuch bei Bedarf direkt beim Hersteller herunter.
 
 ## Software, die im Vortrag erwähnt wird
 
@@ -31,7 +31,7 @@ Seestar und ZWO sind Marken ihrer jeweiligen Inhaber. Alle weiteren genannten Pr
 
 ## KI-generierte Bilder
 
-Wenn Sie mit den Prompts aus [`04_bildprompts.md`](04_bildprompts.md) Bilder erzeugen, prüfen Sie die Nutzungsbedingungen des verwendeten Dienstes für eine Verwendung im Vortrag und bei Weitergabe. Dokumentieren Sie Dienst und Datum der Erzeugung hier.
+Im Ordner [`Bilder-KI/`](Bilder-KI/) liegen als KI-generiert geführte Illustrationen. Dienst und Erstellungsdatum sind nicht für alle Dateien dokumentiert. Ergänzen Sie diese Angaben, sobald sie bekannt sind. Prüfen Sie vor der Weitergabe außerdem die Nutzungsbedingungen des jeweiligen Dienstes. Bildprompts finden sich in [`04_bildprompts.md`](Vorbereitung-und-Skripte/04_bildprompts.md) und [`06_bildprompts-v2.md`](Vorbereitung-und-Skripte/06_bildprompts-v2.md).
 
 | Folie | Dienst | Datum | Hinweis |
 |---|---|---|---|

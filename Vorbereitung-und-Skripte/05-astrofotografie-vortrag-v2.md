@@ -2,6 +2,8 @@
 
 **VHS-Vortrag, Version 2 (kompakt, mit Praxisbezug)**  
 **Untertitel:** Astrofotografie für Einsteiger: aufnehmen, stacken, staunen  
+**Status:** Gehalten am 4. Dezember 2026
+
 **Termin:** 4. Dezember, 19:00 Uhr  
 **Zielgruppe:** Interessierte ohne Vorkenntnisse in Astronomie, Physik oder Fotografie  
 **Geplante Dauer:** ca. 90–110 Minuten  
@@ -42,7 +44,7 @@ Eigene Aufnahmen sollen möglichst durchgehend verwendet werden. Platzhalter sin
 
 **Layoutsystem:** Folientitel und maximal wenige Kernpunkte auf dunklem Hintergrund. Erklärgrafiken bevorzugt als 4:3- oder 1:1-Bild neben Text; eigene Astrofotos bei Ergebnis- und Staunfolien großflächig. Vergleichsfolien mit gleich großen, exakt ausgerichteten Panels und konstantem Bildausschnitt. Tabellen und Rezeptwerte als native PowerPoint-Elemente. Die technischen Konstruktionslinien sind dezent, nicht dekorativ.
 
-**Unterscheidung:** `KI-Illustration` erklärt ein Konzept, `Eigenes Foto` dokumentiert ein reales Ergebnis, `Natives Schaubild` zeigt präzise Messwerte oder Geometrie, `Screenshot` zeigt eine echte Softwareansicht. Für die KI-Illustrationen gilt der Stilblock in [`06_bildprompts-v2_technisch-wissenschaftlich.md`](06_bildprompts-v2_technisch-wissenschaftlich.md). Keine Logos oder künstlichen UI-Texte in generierten Bildern.
+**Unterscheidung:** `KI-Illustration` erklärt ein Konzept, `Eigenes Foto` dokumentiert ein reales Ergebnis, `Natives Schaubild` zeigt präzise Messwerte oder Geometrie, `Screenshot` zeigt eine echte Softwareansicht. Für die KI-Illustrationen gilt der Stilblock in [`06_bildprompts-v2.md`](06_bildprompts-v2.md). Keine Logos oder künstlichen UI-Texte in generierten Bildern.
 
 **Didaktische Konstante:** Alltagsvergleich zuerst, wissenschaftliche Erklärung danach. Der neue Stil darf die Verständlichkeit für Einsteiger nicht verringern. **Vorhandene Folientexte, Sprechtexte, Rezepte und Folienreihenfolge bleiben unverändert.**
 

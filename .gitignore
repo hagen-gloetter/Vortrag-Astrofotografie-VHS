@@ -2,7 +2,10 @@
 .DS_Store
 
 # Urheberrechtlich geschützte Herstellerhandbücher nicht veröffentlichen
-Manuals/
+/Handbuecher/
+/Handbücher/
+/Manuals/
+*User_Manual*.pdf
 
 # Python
 __pycache__/
@@ -25,8 +28,3 @@ Präsenation/~$Astro-fotografie-v2.pptx
 *.fits
 *.FIT
 *.FITS
-
-Präsenation/~$Astro-fotografie-v5.pptx
-Präsenation/~$Astro-fotografie-v6.pptx
-Präsenation/~$Astro-fotografie-v7.pptx
-Präsenation/~$Astro-fotografie-v8.pptx

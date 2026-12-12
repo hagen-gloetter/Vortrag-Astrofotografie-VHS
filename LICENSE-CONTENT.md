@@ -9,9 +9,9 @@ Die Texte dieses Repositories stehen unter der Lizenz **Creative Commons Namensn
 
 ## Was diese Lizenz umfasst
 
-- das Vortragsskript (`02-astrofotografie-vortrag.md`)
+- die Vortragsskripte, darunter [`02-astrofotografie-vortrag.md`](Vorbereitung-und-Skripte/02-astrofotografie-vortrag.md) und [`05-astrofotografie-vortrag-v2.md`](Vorbereitung-und-Skripte/05-astrofotografie-vortrag-v2.md)
 - Folientexte, Sprechtexte und Merkzeilen
-- die Prompts (`01_prompt.md`, `04_bildprompts.md`)
+- die Prompts ([`01_prompt.md`](Vorbereitung-und-Skripte/01_prompt.md), [`04_bildprompts.md`](Vorbereitung-und-Skripte/04_bildprompts.md), [`06_bildprompts-v2.md`](Vorbereitung-und-Skripte/06_bildprompts-v2.md))
 - weitere Texte in diesem Repository
 
 ## Was sie nicht umfasst
